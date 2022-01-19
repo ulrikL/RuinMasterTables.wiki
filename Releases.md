@@ -2,14 +2,18 @@
 Main goal to get support for monsters in the application.
 
 
-<a href="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png" target="_blank">
-  <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png width="200"/>
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png" target="_blank">
+  <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png/" width="250">
 </a>
-
-![](https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png)
-![](https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_stats.png)
-![](https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_combat.png)
-![](https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_abilities.png)
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_stats.png" target="_blank">
+  <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_stats.png/" width="250">
+</a>
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_combat.png" target="_blank">
+  <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_combat.png/" width="250">
+</a>
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_abilities.png" target="_blank">
+  <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_abilities.png/" width="250">
+</a>
 
 # Release 2.0: First APK available
 Main goal to get an APK built and published.
