@@ -1,5 +1,7 @@
 # Release 3.0: Monsters
 Main goal to get support for monsters in the application.
+<img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png" width="480">
+
 ![](https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png)
 ![](https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_stats.png)
 ![](https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_combat.png)
