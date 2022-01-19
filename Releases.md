@@ -1,17 +1,16 @@
 # Release 3.0: Monsters
 Main goal to get support for monsters in the application.
 
-
-<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png" target="_blank">
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/master/wiki_images/v3.0/monster_list.png" target="_blank">
   <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_list.png/" width="250">
 </a>
-<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_stats.png" target="_blank">
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/master/wiki_images/v3.0/monster_stats.png" target="_blank">
   <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_stats.png/" width="250">
 </a>
-<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_combat.png" target="_blank">
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/master/wiki_images/v3.0/monster_combat.png" target="_blank">
   <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_combat.png/" width="250">
 </a>
-<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_abilities.png" target="_blank">
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/master/wiki_images/v3.0/monster_abilities.png" target="_blank">
   <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.0/monster_abilities.png/" width="250">
 </a>
 
