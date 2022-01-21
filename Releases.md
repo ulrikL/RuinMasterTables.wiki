@@ -1,3 +1,10 @@
+# Release 3.1: Clickable monsters
+Main goal to be able top open monster dialog by clicking monster namen in hex crawling dialog
+
+<a href="https://raw.githubusercontent.com/ulrikL/RuinMasterTables/master/wiki_images/v3.1/clickable_monsters.png" target="_blank">
+  <img src="https://github.com/ulrikL/RuinMasterTables/blob/master/wiki_images/v3.1/clickable_monsters.png/" width="250">
+</a>
+
 # Release 3.0: Monsters
 Main goal to get support for monsters in the application.
 
